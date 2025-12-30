@@ -1,0 +1,2 @@
+total_transactions,total_accounts,sar_transactions,sar_rate,avg_amount,median_amount,std_amount,outliers_count,outliers_rate,avg_degree,max_degree
+121457,1446,65,0.05351688251809282,540.9377834953934,537.79,263.05818397207884,0,0.0,179.40472673559822,2273.0
